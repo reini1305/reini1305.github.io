@@ -17,13 +17,13 @@ Post about
 # Projects
 - [Meshtastic](/posts/meshtastic)
 - EP44 typewriter as printer
-- Pedelec
+- [Pedelec](/posts/pedelec)
 - Bluetooth Box
 - Gameboy games
 - Gameboy printer shenanigans
 - Gameboy slideshow / powerpoint
 - tmux keyboard
-- Floppy Copier
+- [Floppy Copier](/posts/floppy-copier)
 - Wordclock
 - Thermal Camera
 - Rocker plate cycling
