@@ -5,7 +5,7 @@ draft: false # Set 'false' to publish
 tableOfContents: false # Enable/disable Table of Contents
 description: 'What if your camera recorded on floppy disk or CDs?'
 categories:
-  - Photograpy
+  - Photography
 tags:
   - mavica
   - retro computing
