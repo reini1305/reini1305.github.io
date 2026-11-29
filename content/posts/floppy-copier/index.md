@@ -13,7 +13,7 @@ tags:
   - raspberry pi
 ---
 
-I have a recurring problem when traveling with Mavica cameras (post about them coming soon :tm:) that save images on floppy disks: carrying a massive amount of floppy disks or repeatedly copying images back to other storage media. I do have an USB floppy drive but I don't want to carry a laptop with me necessarily.
+I have a recurring problem when traveling with [Mavica cameras](/posts/floppy-copier) that save images on floppy disks: carrying a massive amount of floppy disks or repeatedly copying images back to other storage media. I do have an USB floppy drive but I don't want to carry a laptop with me necessarily.
 
 ## Requirements
 My requirements for a tool to copy images/videos off a floppy:
