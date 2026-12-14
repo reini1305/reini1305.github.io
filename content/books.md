@@ -8,6 +8,7 @@ title = 'Books'
 
 | Book  | When |
 | ----- | ----- |
+| Karen Hao - *Empire of AI* | December |
 | James S. A. Corey - *The Mercy of Gods*  | November |
 | Patrick Radden Keefe - *London Calling* | October |
 | James S. A. Corey - *The Faith of Beasts*  | August |
